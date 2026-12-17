@@ -24,14 +24,3 @@ Available daily rewards can also appear in game chat when you log in. Turn off *
 The game supplies the daily claim and usage counters. Free Use Daily reads them on login and each game tick, so activity on another client is reflected once RuneLite receives the updated state. The daily infobox disappears when you use up the allowance and reappears when the game resets it. Reward quantities depend on your claimed diary tier. See the [OSRS Wiki Achievement Diary reward table](https://oldschool.runescape.wiki/w/Achievement_Diary/Rewards).
 
 The Tears of Guthix reminder records the last visit Free Use Daily observed in RuneLite for your account profile. It prompts you to check with Juna seven UTC calendar days later, or when it has no visit date saved. A visit on mobile can leave that reminder stale. Juna confirms your current eligibility.
-
-## Build and run locally
-
-From the project root, use the included Gradle wrapper:
-
-```sh
-./gradlew build
-./gradlew run
-```
-
-The build runs the tests and writes the plugin JAR to `build/libs/`. The run task starts RuneLite in developer mode with Free Use Daily loaded. The plugin targets Java 11 bytecode and builds against RuneLite 1.13.9 by default. Use `-PruneLiteVersion=<version>` to select another compatible RuneLite version.
